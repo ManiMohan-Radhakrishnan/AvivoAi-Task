@@ -1,0 +1,5 @@
+/* CSS Reset handled by Chakra UI */
+/* Custom global font adjustments if needed */
+:root {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
